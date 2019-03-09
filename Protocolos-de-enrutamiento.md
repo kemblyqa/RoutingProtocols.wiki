@@ -12,7 +12,7 @@ Es un protocolo de enrutamiento del tipo vector distancia y estado de enlace des
 
 * **Tabla de vecinos**: mantiene la información de los routers adyacentes.
 * **Tabla de encaminamiento**: contiene las mejores rutas hacia un destino, los router EIGRP mantienen una tabla de encaminamiento por cada protocolo de red. Esta tabla se encuentra formada por los siguientes campos:
-   *** Distancia factible**: es la métrica calculada más baja hacia cada destino.
+   * **Distancia factible**: es la métrica calculada más baja hacia cada destino.
    * **Origen de ruta**: ID del router que publica la ruta.
    * **Distancia informada**
    * **Información de interfaz**: interfaz por la cual se puede alcanzar el destino.
