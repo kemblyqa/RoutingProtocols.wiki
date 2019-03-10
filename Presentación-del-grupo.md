@@ -1,6 +1,6 @@
 ## Instituto Tecnológico de Costa Rica
 
-### Curso de redes
+### Curso: Redes
 
 **Estudiantes:**
 
