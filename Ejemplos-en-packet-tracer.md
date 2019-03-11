@@ -5,3 +5,11 @@ Esta se puede implementar en redes empresariales que normalmente se dividen en m
 ## **Implementación de EIGRP**
 
 La implementación de EIGRP se puede realizar en muchas redes empresariales grandes. Esto ya que entre sus ventajas está que cuando se ha realizado un cambio, no se debe modificar toda la tabla de enrutamiento, sino que sólo los afectados. Es bastante útil en redes WAN, ya que consume poco ancho de banda y además está constantemente verificando que la red es estable.
+
+# Packet Tracer
+
+En el siguiente enlace se podrán descargar la configuración y representación correspondiente a los protocolos EIGRP y OSPF en Cisco Packet Tracer.
+
+Link de descarga: https://drive.google.com/open?id=1I7LcKQQQmijP4lZxPW1Ffg9J4fd9bggf
+
+ Add a custom footer
