@@ -12,6 +12,10 @@ Froehlich, A. (2016). Comparing Dynamic Routing Protocols. Retrieved from https:
  
 Guía de diseño de OSPF. (s.f.). Retrieved from https://www.cisco.com/c/es_mx/support/docs/ip/open-shortest-path-first-ospf/7039-1.pdf
  
+Lobato, G. (2014). CURSO 6-1 Explicacion de protocolo EIGRP. [online] YouTube. Available at: https://www.youtube.com/watch?v=H4MIhZDTog4 [Accessed 10 Mar. 2019].
+
+Lobato, G. (2014). CURSO 7-1 Explicacion de protocolo OSPF. [online] YouTube. Available at: https://www.youtube.com/watch?v=dwT5du44t_8 [Accessed 10 Mar. 2019].
+
 IBM Knowledge Center. (s.f.). Retrieved from https://www.ibm.com/support/knowledgecenter/es/ssw_ibm_i_73/rzajw/rzajwospf.htm
  
 Introducción a EIGRP. (s.f.). Retrieved from https://www.cisco.com/c/es_mx/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13669-1.pdf
