@@ -2,5 +2,5 @@
 * [Explicación sobre los protocolos](https://github.com/kemblyqa/RoutingProtocols/wiki/Protocolos-de-enrutamiento)
 * [Fortalezas de los algoritmos](https://github.com/kemblyqa/RoutingProtocols/wiki/Fortalezas-de-los-algoritmos)
 * [Ejemplos de uso](https://github.com/kemblyqa/RoutingProtocols/wiki/Ejemplos-de-uso)
-* [Implementación](https://github.com/kemblyqa/RoutingProtocols/wiki/Ejemplos-en-packet-tracer)
+* [Implementación](https://github.com/kemblyqa/RoutingProtocols/wiki/Implementación)
 * [Referencias](https://github.com/kemblyqa/RoutingProtocols/wiki/Referencias)
